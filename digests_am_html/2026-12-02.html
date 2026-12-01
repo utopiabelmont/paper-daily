@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>交叉方向论文图卡 2026-12-02</title>
+<style>
+:root{--bg:#FAF9F5;--surface:#FFFFFF;--border:#E3E1D9;--rule:#EFEDE6;--ink:#22221F;--ink2:#55544E;--ink3:#8A8880;--accent:#1C5CAB;--bar:#2A78D6;--track:#CDE2FB;--barmute:#A9A79F;--trackmute:#ECEBE5;--ledebg:#FCF5E8;--ledebar:#E09A2E;--tagbg:#F1EFE8;--good:#0CA30C;--warn:#FAB219;--bad:#D03B3B;--onstatus:#FFFFFF;--onwarn:#22221F}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#141413;--surface:#1D1D1B;--border:#34332F;--rule:#2A2A27;--ink:#F0EFEC;--ink2:#C3C2B7;--ink3:#8F8E86;--accent:#86B6EF;--bar:#3987E5;--track:#1F3556;--barmute:#77756E;--trackmute:#2C2C29;--ledebg:#2A2418;--ledebar:#C98500;--tagbg:#2A2A27;--good:#0CA30C;--warn:#FAB219;--bad:#D03B3B;--onstatus:#FFFFFF;--onwarn:#22221F}}
+:root[data-theme="dark"]{--bg:#141413;--surface:#1D1D1B;--border:#34332F;--rule:#2A2A27;--ink:#F0EFEC;--ink2:#C3C2B7;--ink3:#8F8E86;--accent:#86B6EF;--bar:#3987E5;--track:#1F3556;--barmute:#77756E;--trackmute:#2C2C29;--ledebg:#2A2418;--ledebar:#C98500;--tagbg:#2A2A27;--good:#0CA30C;--warn:#FAB219;--bad:#D03B3B;--onstatus:#FFFFFF;--onwarn:#22221F}
+
+body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);
+     color:var(--ink);max-width:720px;margin:0 auto;padding:24px 16px;line-height:1.6}
+h1{font-size:20px;font-weight:600;margin:0 0 2px}
+.date{color:var(--ink3);font-size:13px;margin-bottom:16px}
+
+.ov,.pc,.pc-head,.sc,.mt,.kp,.dm,.kpi{border-collapse:collapse;border-spacing:0}
+.kpi{margin:0 0 6px}
+.kpi-c{padding:0 30px 0 0;vertical-align:bottom}
+.kpi-v{font-size:22px;font-weight:600;color:var(--ink);line-height:1.2}
+.kpi-l{font-size:12px;color:var(--ink3)}
+.note{font-size:13px;color:var(--ink2);margin:8px 0 0}
+.sec{font-size:13px;font-weight:600;color:var(--ink3);margin:26px 0 10px;letter-spacing:.04em}
+.ov{width:100%;background:var(--surface);border:1px solid var(--border);border-radius:10px}
+.ov-c{padding:10px 10px;vertical-align:top}
+.sep{border-top:1px solid var(--rule)}
+.ov-no{width:22px;font-size:12px;color:var(--ink3);padding-top:12px}
+.ov-ti a{font-size:14px;font-weight:600;color:var(--accent);text-decoration:none}
+.ov-q{font-size:12px;color:var(--ink2);margin-top:2px;line-height:1.55}
+.ov-sc{width:96px;padding-top:12px}
+.sc-c{padding:0;vertical-align:middle}
+.sc-num{font-size:13px;font-weight:600;color:var(--ink);padding-left:8px;white-space:nowrap}
+.mt-on,.mt-off,.mt-mon,.mt-moff{padding:0;height:6px;line-height:0;font-size:0}
+.mt-on{background:var(--bar)}
+.mt-off{background:var(--track)}
+.mt-mon{background:var(--barmute)}
+.mt-moff{background:var(--trackmute)}
+.pc{width:100%;background:var(--surface);border:1px solid var(--border);border-radius:12px;margin:0 0 16px}
+.pc-in{padding:16px 18px 14px}
+.pc-head{width:100%;margin:0 0 8px}
+.ph-c{padding:0;vertical-align:middle}
+.pc-no{font-size:12px;font-weight:600;color:var(--ink3);margin-right:8px}
+.pc-tag{font-size:12px;color:var(--ink2);background:var(--tagbg);border-radius:10px;padding:2px 9px}
+.pc-title{font-size:17px;font-weight:600;line-height:1.45;margin:0;color:var(--ink)}
+.pc-title a{color:var(--ink);text-decoration:none}
+.pc-en{font-size:12px;color:var(--ink3);margin:3px 0 12px;line-height:1.5}
+.pc-en a{color:var(--accent);text-decoration:none}
+.lede{background:var(--ledebg);border-left:3px solid var(--ledebar);border-radius:0 8px 8px 0;padding:9px 12px;margin:0 0 12px}
+.lede-l{font-size:12px;font-weight:600;color:var(--ink3);margin:0 0 2px}
+.lede-t{font-size:15px;color:var(--ink);line-height:1.65}
+.lede-r{font-size:13px;color:var(--ink2);line-height:1.6;margin-top:4px}
+a.ask{color:inherit;text-decoration:none}
+.go{color:var(--accent);font-size:12px;padding-left:3px}
+.kp{width:100%}
+.kp-k{width:44px;font-size:12px;font-weight:600;color:var(--ink3);padding:9px 0 7px;vertical-align:top}
+.kp-v{font-size:14px;color:var(--ink);line-height:1.65;padding:7px 0;vertical-align:top}
+.kp-li{margin:0 0 4px}
+.kp-b{font-weight:600}
+.kp-s{color:var(--ink2)}
+.dot{color:var(--ink3);padding-right:6px}
+.st{display:inline-block;width:16px;height:16px;line-height:16px;border-radius:8px;text-align:center;
+    font-size:11px;font-weight:700;margin-right:6px;vertical-align:1px}
+.st-good{background:var(--good);color:var(--onstatus)}
+.st-warn{background:var(--warn);color:var(--onwarn)}
+.st-bad{background:var(--bad);color:var(--onstatus)}
+.st-info{background:var(--tagbg);color:var(--ink2)}
+.dm-c{padding:2px 14px 0 0;vertical-align:top}
+.dm-l{font-size:12px;color:var(--ink3);white-space:nowrap;margin-bottom:3px}
+.dm-l b{color:var(--ink);font-weight:600}
+.dm-hi b{color:var(--accent)}
+.terms{margin-top:10px;border-top:1px solid var(--rule);padding-top:8px}
+.terms summary{cursor:pointer;font-size:12px;color:var(--ink3)}
+.term{font-size:13px;color:var(--ink2);line-height:1.6;margin-top:6px}
+.term b{color:var(--ink)}
+.nw-it{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:11px 14px;margin:0 0 10px}
+.nw-t{font-size:14px;font-weight:600;color:var(--accent);text-decoration:none}
+.nw-m{font-size:12px;color:var(--ink3);margin:2px 0 4px}
+.nw-b{font-size:13px;color:var(--ink2);line-height:1.6}
+.notice{background:var(--surface);border:1px dashed var(--border);border-radius:10px;padding:12px 14px;
+        font-size:14px;color:var(--ink2);margin:0 0 10px}
+.notice b{color:var(--ink)}
+.legend{font-size:12px;color:var(--ink3);line-height:1.8}
+.legend .st{width:14px;height:14px;line-height:14px;font-size:10px;margin:0 3px 0 0}
+
+.foot{margin-top:28px;border-top:1px solid var(--rule);padding-top:12px}
+/* 解析不了的卡片按旧版样式原样显示 */
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:18px 20px;margin-bottom:18px}
+.card .meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:12px}
+.card .pill{background:var(--tagbg);color:var(--ink2);border-radius:12px;padding:2px 10px}
+.card .meta a{color:var(--accent);text-decoration:none}
+.card h2{font-size:16px;font-weight:600;margin:0 0 2px}
+.card .en{color:var(--ink3);font-size:12px;margin-bottom:10px}
+.card a.blk{display:block;text-decoration:none;color:inherit}
+.card .q,.card .m,.card .res,.card .conc,.card .news{border-radius:8px;padding:8px 12px;font-size:13px;margin-bottom:8px;
+     background:var(--tagbg);color:var(--ink)}
+.card .m span,.card .res span{display:block;font-weight:400;font-size:12px;color:var(--ink2);margin-top:2px}
+.card .term{font-size:12px;margin-top:8px}
+</style>
+</head>
+<body>
+<h1>交叉方向论文图卡</h1>
+<div class="date">2026-12-02</div>
+<table class="kpi" role="presentation" cellpadding="0" cellspacing="0"><tr><td class="kpi-c"><div class="kpi-v">4</div><div class="kpi-l">候选</div></td><td class="kpi-c"><div class="kpi-v">3</div><div class="kpi-l">预筛排除</div></td><td class="kpi-c"><div class="kpi-v">1</div><div class="kpi-l">入选</div></td><td class="kpi-c"><div class="kpi-v">0</div><div class="kpi-l">备选</div></td></tr></table><div class="sec">今日速览 · 1 篇</div>
+<table class="ov" role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td class="ov-c ov-no">1</td><td class="ov-c ov-ti"><a href="#p1">借助生成式 AI 增强人机协作实现焊接机器人的人在环预测性控制</a><div class="ov-q">弧焊机器人化既需要操作者能便捷远程执行焊接动作，又需要增强其自适应决策能力，如何同时满足这两点？</div></td><td class="ov-c ov-sc"><table class="sc" role="presentation" cellpadding="0" cellspacing="0" align="right"><tr><td class="sc-c"><table class="mt" role="presentation" cellpadding="0" cellspacing="0" width="56"><tr><td class="mt-on" width="32" height="6"></td><td class="mt-off" width="24" height="6"></td></tr></table></td><td class="sc-c sc-num">57</td></tr></table></td></tr></table>
+<div class="sec">论文图卡</div>
+<table class="pc" id="p1" role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td class="pc-in">
+<table class="pc-head" role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td class="ph-c"><span class="pc-no">01</span><span class="pc-tag">激光焊接视觉监测</span></td><td class="ph-c" align="right"><table class="sc" role="presentation" cellpadding="0" cellspacing="0" align="right"><tr><td class="sc-c"><table class="mt" role="presentation" cellpadding="0" cellspacing="0" width="56"><tr><td class="mt-on" width="32" height="6"></td><td class="mt-off" width="24" height="6"></td></tr></table></td><td class="sc-c sc-num">57</td></tr></table></td></tr></table>
+<h2 class="pc-title"><a href="http://arxiv.org/abs/2611.40107v1" target="_blank">借助生成式 AI 增强人机协作实现焊接机器人的人在环预测性控制</a></h2>
+<div class="pc-en">Human Predictive Control of Welding Robot through Generative AI Enhanced Human-Robot Collaboration · <a href="http://arxiv.org/abs/2611.40107v1" target="_blank">arXiv 2611.40107</a></div>
+<div class="lede"><div class="lede-l">结论</div><div class="lede-t"><a class="ask" href="https://claude.ai/new?q=%E8%AF%B7%E5%88%86%E4%B8%A4%E9%83%A8%E5%88%86%E5%9B%9E%E7%AD%94%EF%BC%9A%E7%AC%AC%E4%B8%80%E9%83%A8%E5%88%86%EF%BC%8C%E5%85%88%E8%81%94%E7%BD%91%E6%90%9C%E7%B4%A2%EF%BC%8C%E7%BB%99%E5%87%BA%E4%BB%A5%E4%BA%BA%E4%B8%BA%E4%B8%AD%E5%BF%83%E7%9A%84%E4%BA%BA%E6%9C%BA%E5%8D%8F%E4%BD%9C%EF%BC%88human-centric%20HRC%EF%BC%89%E8%8C%83%E5%BC%8F%E7%9A%84%E9%80%9A%E7%94%A8%E5%AE%9A%E4%B9%89%EF%BC%9B%E7%AC%AC%E4%BA%8C%E9%83%A8%E5%88%86%EF%BC%8C%E7%BB%93%E5%90%88%E8%AE%BA%E6%96%87Human%20Predictive%20Control%20of%20Welding%20Robot%20through%20Generative%20AI%20Enhanced%20Human-Robot%20Collaboration%EF%BC%88arXiv%202611.40107%EF%BC%89%E8%AF%B4%E6%98%8E%E5%AE%83%E5%9C%A8%E6%96%87%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%9A%E8%AE%BA%E6%96%87%E6%8A%8A%E8%AF%A5%E7%B3%BB%E7%BB%9F%E4%BD%9C%E4%B8%BA%E7%BB%9F%E4%B8%80%E4%BA%BA%E7%B1%BB%E4%B8%93%E9%95%BF%E3%80%81%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%89%A7%E8%A1%8C%E4%B8%8E%E8%AE%A1%E7%AE%97%E6%99%BA%E8%83%BD%E7%9A%84%E4%BB%A5%E4%BA%BA%E4%B8%BA%E4%B8%AD%E5%BF%83%20HRC%20%E8%8C%83%E5%BC%8F%E7%9A%84%E8%8C%83%E4%BE%8B%EF%BC%8C%E6%A0%B8%E5%BF%83%E6%98%AF%E7%94%A8%20HL-VAE%20%E9%A2%84%E6%B5%8B%E7%86%94%E6%B1%A0%E6%BC%94%E5%8C%96%E6%9D%A5%E6%94%AF%E6%8C%81%E5%89%8D%E7%9E%BB%E5%86%B3%E7%AD%96%E3%80%82%E5%B9%B6%E8%AE%A8%E8%AE%BA%E5%A6%82%E4%BD%95%E5%BB%B6%E4%BC%B8%E5%88%B0%E6%88%91%E7%9A%84%E7%A0%94%E7%A9%B6%E6%96%B9%E5%90%91%E3%80%82" target="_blank">用生成模型预测熔池图像演化，可把焊工的预判能力嵌入遥操作系统，形成以人为中心的人机协作范式<span class="go">↗</span></a></div><div class="lede-r">↳ 与我研究方向的关联在于结构／随机信息的隐空间解耦可迁移到激光增材熔池视觉监测，用于分离稳定几何特征与随机飞溅扰动。</div></div>
+<table class="kp" role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td class="kp-k">问题</td><td class="kp-v"><a class="ask" href="https://claude.ai/new?q=%E8%AF%B7%E5%88%86%E4%B8%A4%E9%83%A8%E5%88%86%E5%9B%9E%E7%AD%94%EF%BC%9A%E7%AC%AC%E4%B8%80%E9%83%A8%E5%88%86%EF%BC%8C%E5%85%88%E8%81%94%E7%BD%91%E6%90%9C%E7%B4%A2%EF%BC%8C%E7%BB%99%E5%87%BA%E4%BA%BA%E6%9C%BA%E5%8D%8F%E4%BD%9C%EF%BC%88HRC%EF%BC%89%E7%84%8A%E6%8E%A5%E4%B8%AD%E7%9A%84%E9%81%A5%E6%93%8D%E4%BD%9C%E4%B8%8E%E6%93%8D%E4%BD%9C%E8%80%85%E8%87%AA%E9%80%82%E5%BA%94%E5%86%B3%E7%AD%96%E7%9A%84%E9%80%9A%E7%94%A8%E5%AE%9A%E4%B9%89%EF%BC%9B%E7%AC%AC%E4%BA%8C%E9%83%A8%E5%88%86%EF%BC%8C%E7%BB%93%E5%90%88%E8%AE%BA%E6%96%87Human%20Predictive%20Control%20of%20Welding%20Robot%20through%20Generative%20AI%20Enhanced%20Human-Robot%20Collaboration%EF%BC%88arXiv%202611.40107%EF%BC%89%E8%AF%B4%E6%98%8E%E5%AE%83%E5%9C%A8%E6%96%87%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%9A%E8%AE%BA%E6%96%87%E6%8C%87%E5%87%BA%E6%9C%89%E6%95%88%E7%9A%84%20HRC%20%E7%84%8A%E6%8E%A5%E7%B3%BB%E7%BB%9F%E5%BF%85%E9%A1%BB%E5%90%8C%E6%97%B6%E8%A7%A3%E5%86%B3%E4%BE%BF%E6%8D%B7%E9%81%A5%E6%93%8D%E4%BD%9C%E7%9A%84%E7%89%A9%E7%90%86%E6%89%A7%E8%A1%8C%E9%97%AE%E9%A2%98%E5%92%8C%E5%A2%9E%E5%BC%BA%E6%93%8D%E4%BD%9C%E8%80%85%E8%87%AA%E9%80%82%E5%BA%94%E5%86%B3%E7%AD%96%E8%83%BD%E5%8A%9B%E7%9A%84%E9%97%AE%E9%A2%98%E3%80%82" target="_blank">弧焊机器人化既需要操作者能便捷远程执行焊接动作，又需要增强其自适应决策能力，如何同时满足这两点？<span class="go">↗</span></a></td></tr><tr><td class="kp-k sep">方法</td><td class="kp-v sep"><div class="kp-li"><a class="ask" href="https://claude.ai/new?q=%E8%AF%B7%E5%88%86%E4%B8%A4%E9%83%A8%E5%88%86%E5%9B%9E%E7%AD%94%EF%BC%9A%E7%AC%AC%E4%B8%80%E9%83%A8%E5%88%86%EF%BC%8C%E5%85%88%E8%81%94%E7%BD%91%E6%90%9C%E7%B4%A2%EF%BC%8C%E7%BB%99%E5%87%BA%E5%9F%BA%E4%BA%8E%E8%99%9A%E6%8B%9F%E7%8E%B0%E5%AE%9E%EF%BC%88VR%EF%BC%89%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%81%A5%E6%93%8D%E4%BD%9C%E7%9A%84%E9%80%9A%E7%94%A8%E5%AE%9A%E4%B9%89%EF%BC%9B%E7%AC%AC%E4%BA%8C%E9%83%A8%E5%88%86%EF%BC%8C%E7%BB%93%E5%90%88%E8%AE%BA%E6%96%87Human%20Predictive%20Control%20of%20Welding%20Robot%20through%20Generative%20AI%20Enhanced%20Human-Robot%20Collaboration%EF%BC%88arXiv%202611.40107%EF%BC%89%E8%AF%B4%E6%98%8E%E5%AE%83%E5%9C%A8%E6%96%87%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%9A%E6%93%8D%E4%BD%9C%E8%80%85%E9%80%9A%E8%BF%87%E6%89%8B%E6%8C%81%E6%8E%A7%E5%88%B6%E5%99%A8%E8%BF%9C%E7%A8%8B%E8%B0%83%E6%95%B4%E7%84%8A%E6%9E%AA%E8%BF%90%E5%8A%A8%EF%BC%8C%E5%90%8C%E6%97%B6%E5%9C%A8%E6%B2%89%E6%B5%B8%E5%BC%8F%20VR%20%E7%8E%AF%E5%A2%83%E4%B8%AD%E6%9F%A5%E7%9C%8B%E5%A4%9A%E6%BA%90%E5%AE%9E%E6%97%B6%E4%BF%A1%E6%81%AF%EF%BC%8C%E4%BB%A5%E8%A7%84%E9%81%BF%E7%9B%B4%E6%8E%A5%E7%8E%B0%E5%9C%BA%E6%93%8D%E4%BD%9C%E7%9A%84%E5%8D%B1%E9%99%A9%E4%B8%8E%E5%B1%80%E9%99%90%E3%80%82" target="_blank"><span class="dot">•</span><span class="kp-b">基于 VR 的遥操作系统</span><span class="kp-s">　手持控制器调焊枪</span><span class="go">↗</span></a></div><div class="kp-li"><a class="ask" href="https://claude.ai/new?q=%E8%AF%B7%E5%88%86%E4%B8%A4%E9%83%A8%E5%88%86%E5%9B%9E%E7%AD%94%EF%BC%9A%E7%AC%AC%E4%B8%80%E9%83%A8%E5%88%86%EF%BC%8C%E5%85%88%E8%81%94%E7%BD%91%E6%90%9C%E7%B4%A2%EF%BC%8C%E7%BB%99%E5%87%BAHybrid%20Latent%20Variational%20Autoencoder%EF%BC%88HL-VAE%EF%BC%89%E7%9A%84%E9%80%9A%E7%94%A8%E5%AE%9A%E4%B9%89%EF%BC%9B%E7%AC%AC%E4%BA%8C%E9%83%A8%E5%88%86%EF%BC%8C%E7%BB%93%E5%90%88%E8%AE%BA%E6%96%87Human%20Predictive%20Control%20of%20Welding%20Robot%20through%20Generative%20AI%20Enhanced%20Human-Robot%20Collaboration%EF%BC%88arXiv%202611.40107%EF%BC%89%E8%AF%B4%E6%98%8E%E5%AE%83%E5%9C%A8%E6%96%87%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%9A%E8%AE%BA%E6%96%87%E7%94%A8%20HL-VAE%20%E5%9C%A8%E9%9A%90%E7%A9%BA%E9%97%B4%E4%B8%AD%E6%8A%8A%E7%86%94%E6%B1%A0%E5%9B%BE%E5%83%8F%E7%9A%84%E7%BB%93%E6%9E%84%E4%BF%A1%E6%81%AF%E4%B8%8E%E9%9A%8F%E6%9C%BA%E4%BF%A1%E6%81%AF%E8%A7%A3%E8%80%A6%E3%80%82" target="_blank"><span class="dot">•</span><span class="kp-b">HL-VAE 生成模型</span><span class="kp-s">　隐空间解耦</span><span class="go">↗</span></a></div><div class="kp-li"><a class="ask" href="https://claude.ai/new?q=%E8%AF%B7%E5%88%86%E4%B8%A4%E9%83%A8%E5%88%86%E5%9B%9E%E7%AD%94%EF%BC%9A%E7%AC%AC%E4%B8%80%E9%83%A8%E5%88%86%EF%BC%8C%E5%85%88%E8%81%94%E7%BD%91%E6%90%9C%E7%B4%A2%EF%BC%8C%E7%BB%99%E5%87%BA%E7%86%94%E6%B1%A0%E5%9B%BE%E5%83%8F%E6%BC%94%E5%8C%96%E7%9A%84%E9%95%BF%E6%97%B6%E9%A2%84%E6%B5%8B%E7%9A%84%E9%80%9A%E7%94%A8%E5%AE%9A%E4%B9%89%EF%BC%9B%E7%AC%AC%E4%BA%8C%E9%83%A8%E5%88%86%EF%BC%8C%E7%BB%93%E5%90%88%E8%AE%BA%E6%96%87Human%20Predictive%20Control%20of%20Welding%20Robot%20through%20Generative%20AI%20Enhanced%20Human-Robot%20Collaboration%EF%BC%88arXiv%202611.40107%EF%BC%89%E8%AF%B4%E6%98%8E%E5%AE%83%E5%9C%A8%E6%96%87%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%9A%E8%A7%A3%E8%80%A6%E5%90%8E%E7%9A%84%E6%A8%A1%E5%9E%8B%E5%AE%9E%E7%8E%B0%E5%AF%B9%E6%9C%AA%E6%9D%A5%E7%86%94%E6%B1%A0%E5%9B%BE%E5%83%8F%E6%BC%94%E5%8C%96%E7%9A%84%E7%B2%BE%E7%A1%AE%E9%95%BF%E6%97%B6%E9%A2%84%E6%B5%8B%EF%BC%8C%E4%BB%8E%E8%80%8C%E5%A4%8D%E7%8E%B0%E7%86%9F%E7%BB%83%E7%84%8A%E5%B7%A5%E9%A2%84%E5%88%A4%E7%86%94%E6%B1%A0%E6%BC%94%E5%8C%96%E7%9A%84%E8%83%BD%E5%8A%9B%EF%BC%8C%E9%99%8D%E4%BD%8E%E8%AE%A4%E7%9F%A5%E8%B4%9F%E6%8B%85%E5%B9%B6%E6%94%AF%E6%8C%81%E5%89%8D%E7%9E%BB%E6%80%A7%E5%86%B3%E7%AD%96%E3%80%82" target="_blank"><span class="dot">•</span><span class="kp-b">熔池演化长时预测</span><span class="kp-s">　复现熟练焊工预判</span><span class="go">↗</span></a></div></td></tr><tr><td class="kp-k sep">结果</td><td class="kp-v sep"><div class="kp-li"><a class="ask" href="https://claude.ai/new?q=%E8%AF%B7%E5%88%86%E4%B8%A4%E9%83%A8%E5%88%86%E5%9B%9E%E7%AD%94%EF%BC%9A%E7%AC%AC%E4%B8%80%E9%83%A8%E5%88%86%EF%BC%8C%E5%85%88%E8%81%94%E7%BD%91%E6%90%9C%E7%B4%A2%EF%BC%8C%E7%BB%99%E5%87%BA%E9%81%A5%E6%93%8D%E4%BD%9C%E7%84%8A%E6%8E%A5%E7%B3%BB%E7%BB%9F%E7%9A%84%E5%AF%B9%E6%AF%94%E5%AE%9E%E9%AA%8C%E9%AA%8C%E8%AF%81%E7%9A%84%E9%80%9A%E7%94%A8%E5%AE%9A%E4%B9%89%EF%BC%9B%E7%AC%AC%E4%BA%8C%E9%83%A8%E5%88%86%EF%BC%8C%E7%BB%93%E5%90%88%E8%AE%BA%E6%96%87Human%20Predictive%20Control%20of%20Welding%20Robot%20through%20Generative%20AI%20Enhanced%20Human-Robot%20Collaboration%EF%BC%88arXiv%202611.40107%EF%BC%89%E8%AF%B4%E6%98%8E%E5%AE%83%E5%9C%A8%E6%96%87%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%9A%E8%AE%BA%E6%96%87%E6%8A%A5%E5%91%8A%E5%AF%B9%E6%AF%94%E5%AE%9E%E9%AA%8C%E9%AA%8C%E8%AF%81%E4%BA%86%E6%89%80%E5%BC%80%E5%8F%91%E7%9A%84%E7%B3%BB%E7%BB%9F%E8%83%BD%E5%A4%9F%E5%AE%9E%E7%8E%B0%E5%BF%AB%E9%80%9F%E8%80%8C%E7%B2%BE%E7%A1%AE%E7%9A%84%E8%B0%83%E6%95%B4%EF%BC%8C%E6%91%98%E8%A6%81%E6%9C%AA%E7%BB%99%E5%87%BA%E5%85%B7%E4%BD%93%E6%95%B0%E5%80%BC%E6%8C%87%E6%A0%87%E3%80%82" target="_blank"><span class="st st-good">✓</span><span class="kp-b">对比实验</span><span class="kp-s">：验证系统能实现快速而精确的调整（摘要未给数值）</span><span class="go">↗</span></a></div></td></tr><tr><td class="kp-k sep">评分</td><td class="kp-v sep"><table class="dm" role="presentation" cellpadding="0" cellspacing="0"><tr><td class="dm-c"><div class="dm-l dm-hi">贴近 <b>7</b></div><table class="mt" role="presentation" cellpadding="0" cellspacing="0" width="40"><tr><td class="mt-on" width="28" height="6"></td><td class="mt-off" width="12" height="6"></td></tr></table></td><td class="dm-c"><div class="dm-l">迁移 <b>6</b></div><table class="mt" role="presentation" cellpadding="0" cellspacing="0" width="40"><tr><td class="mt-mon" width="24" height="6"></td><td class="mt-moff" width="16" height="6"></td></tr></table></td><td class="dm-c"><div class="dm-l">份量 <b>5.5</b></div><table class="mt" role="presentation" cellpadding="0" cellspacing="0" width="40"><tr><td class="mt-mon" width="22" height="6"></td><td class="mt-moff" width="18" height="6"></td></tr></table></td><td class="dm-c"><div class="dm-l">新意 <b>6.5</b></div><table class="mt" role="presentation" cellpadding="0" cellspacing="0" width="40"><tr><td class="mt-mon" width="26" height="6"></td><td class="mt-moff" width="14" height="6"></td></tr></table></td><td class="dm-c"><div class="dm-l">证据 <b>3</b></div><table class="mt" role="presentation" cellpadding="0" cellspacing="0" width="40"><tr><td class="mt-mon" width="12" height="6"></td><td class="mt-moff" width="28" height="6"></td></tr></table></td></tr></table></td></tr></table>
+<details class="terms"><summary>术语速查（点开）</summary><div class="term"><b>HL-VAE</b>：混合隐变量自编码器，一类变分自编码器的变体，在隐空间中用不同分量分别承载不同性质的信息。本文中：作为系统核心生成模型，把熔池图像的结构信息与随机信息解耦，支撑未来熔池演化的长时预测。</div><div class="term"><b>人机协作（HRC）</b>：让人与机器人分工配合完成任务的作业方式，人负责判断与干预，机器人负责执行。本文中：论文的 HRC 焊接系统要同时解决遥操作的物理执行与操作者自适应决策能力两方面问题。</div><div class="term"><b>熔池（weld pool）</b>：焊接或激光加工中材料被熔化形成的局部液态区域，其形态反映过程状态。本文中：以图像形式被采集，是 HL-VAE 的预测对象，其演化预测用来复现熟练焊工的预判能力。</div></details>
+</td></tr></table>
+<div class="sec">行业与商业动态 · 2 条</div>
+<div class="nw-it"><a class="nw-t" href="https://news.google.com/rss/articles/CBMipAFBVV95cUxNbEd2OURoYUNvXzJxVDh1STVhclFuR3pmTGMxQy1nQVhEejF0WXNhd3ZZNmdlM29lemFaQ2JvXzd5NkFnQUE5enBXQm9XVS02clg0alR0LUlLSFJWNjhySzZzX3R2TW90SGUycGxicXN4VENxWTJtNGJhdS0tendfeWpLSUk3bzJZZkh2dDdSby1QUjhNMFFRVHZRU0RMQTNUSGVQMg?oc=5" target="_blank">AMiRIS 助力弥合增材制造的资质认证缺口</a><div class="nw-m">Machinery Market · 2026-12-02</div><div class="nw-b">RSS 摘要仅重复标题：报道称 AMiRIS 有助于弥合增材制造的资质认证缺口。摘要片段未披露其具体内容、参与方与适用工艺范围。</div></div>
+<div class="nw-it"><a class="nw-t" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxQN1lxU2N2WGg3clpNekxidm1YOUxWanVjZ3JGQkluMTYyRFNxbnpEVWxYdjJDWWMxcUN6Q1A0emM0d3hNdXVJTDVoS2lhZ1ZWcmpCeWg2dW1ORl9iMUdlSVhXTnNqMGNVUDIyZzdKQTFzZlhZVTFpd3p5d3VudWJ3dUhUVjRTQVlRSjU5S091Mms2N21KZF82NC1BWVRINjd1TVdLbVlvWm5IdDJWRHhNV2drLTc?oc=5" target="_blank">Oqton 发布 MOS 2.0，面向互联化的增材制造生产</a><div class="nw-m">3D Printing Industry · 2026-12-01</div><div class="nw-b">RSS 摘要仅重复标题：Oqton 推出 MOS 2.0，用于互联化的增材制造生产。摘要片段未披露新版本的功能变化与支持的设备范围。</div></div>
+<template id="cards-src"><div class="card">
+  <div class="meta"><span class="pill">激光焊接视觉监测 · 评分57</span>
+    <a href="http://arxiv.org/abs/2611.40107v1">arXiv 原文</a></div>
+  <h2>借助生成式 AI 增强人机协作实现焊接机器人的人在环预测性控制</h2><div class="en">Human Predictive Control of Welding Robot through Generative AI Enhanced Human-Robot Collaboration</div>
+  <a class="blk" href="https://claude.ai/new?q=%E8%AF%B7%E5%88%86%E4%B8%A4%E9%83%A8%E5%88%86%E5%9B%9E%E7%AD%94%EF%BC%9A%E7%AC%AC%E4%B8%80%E9%83%A8%E5%88%86%EF%BC%8C%E5%85%88%E8%81%94%E7%BD%91%E6%90%9C%E7%B4%A2%EF%BC%8C%E7%BB%99%E5%87%BA%E4%BA%BA%E6%9C%BA%E5%8D%8F%E4%BD%9C%EF%BC%88HRC%EF%BC%89%E7%84%8A%E6%8E%A5%E4%B8%AD%E7%9A%84%E9%81%A5%E6%93%8D%E4%BD%9C%E4%B8%8E%E6%93%8D%E4%BD%9C%E8%80%85%E8%87%AA%E9%80%82%E5%BA%94%E5%86%B3%E7%AD%96%E7%9A%84%E9%80%9A%E7%94%A8%E5%AE%9A%E4%B9%89%EF%BC%9B%E7%AC%AC%E4%BA%8C%E9%83%A8%E5%88%86%EF%BC%8C%E7%BB%93%E5%90%88%E8%AE%BA%E6%96%87Human%20Predictive%20Control%20of%20Welding%20Robot%20through%20Generative%20AI%20Enhanced%20Human-Robot%20Collaboration%EF%BC%88arXiv%202611.40107%EF%BC%89%E8%AF%B4%E6%98%8E%E5%AE%83%E5%9C%A8%E6%96%87%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%9A%E8%AE%BA%E6%96%87%E6%8C%87%E5%87%BA%E6%9C%89%E6%95%88%E7%9A%84%20HRC%20%E7%84%8A%E6%8E%A5%E7%B3%BB%E7%BB%9F%E5%BF%85%E9%A1%BB%E5%90%8C%E6%97%B6%E8%A7%A3%E5%86%B3%E4%BE%BF%E6%8D%B7%E9%81%A5%E6%93%8D%E4%BD%9C%E7%9A%84%E7%89%A9%E7%90%86%E6%89%A7%E8%A1%8C%E9%97%AE%E9%A2%98%E5%92%8C%E5%A2%9E%E5%BC%BA%E6%93%8D%E4%BD%9C%E8%80%85%E8%87%AA%E9%80%82%E5%BA%94%E5%86%B3%E7%AD%96%E8%83%BD%E5%8A%9B%E7%9A%84%E9%97%AE%E9%A2%98%E3%80%82" target="_blank"><div class="q">研究问题：弧焊机器人化既需要操作者能便捷远程执行焊接动作，又需要增强其自适应决策能力，如何同时满足这两点？</div></a>
+  <div class="methods">
+    <a class="blk" href="https://claude.ai/new?q=%E8%AF%B7%E5%88%86%E4%B8%A4%E9%83%A8%E5%88%86%E5%9B%9E%E7%AD%94%EF%BC%9A%E7%AC%AC%E4%B8%80%E9%83%A8%E5%88%86%EF%BC%8C%E5%85%88%E8%81%94%E7%BD%91%E6%90%9C%E7%B4%A2%EF%BC%8C%E7%BB%99%E5%87%BA%E5%9F%BA%E4%BA%8E%E8%99%9A%E6%8B%9F%E7%8E%B0%E5%AE%9E%EF%BC%88VR%EF%BC%89%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%81%A5%E6%93%8D%E4%BD%9C%E7%9A%84%E9%80%9A%E7%94%A8%E5%AE%9A%E4%B9%89%EF%BC%9B%E7%AC%AC%E4%BA%8C%E9%83%A8%E5%88%86%EF%BC%8C%E7%BB%93%E5%90%88%E8%AE%BA%E6%96%87Human%20Predictive%20Control%20of%20Welding%20Robot%20through%20Generative%20AI%20Enhanced%20Human-Robot%20Collaboration%EF%BC%88arXiv%202611.40107%EF%BC%89%E8%AF%B4%E6%98%8E%E5%AE%83%E5%9C%A8%E6%96%87%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%9A%E6%93%8D%E4%BD%9C%E8%80%85%E9%80%9A%E8%BF%87%E6%89%8B%E6%8C%81%E6%8E%A7%E5%88%B6%E5%99%A8%E8%BF%9C%E7%A8%8B%E8%B0%83%E6%95%B4%E7%84%8A%E6%9E%AA%E8%BF%90%E5%8A%A8%EF%BC%8C%E5%90%8C%E6%97%B6%E5%9C%A8%E6%B2%89%E6%B5%B8%E5%BC%8F%20VR%20%E7%8E%AF%E5%A2%83%E4%B8%AD%E6%9F%A5%E7%9C%8B%E5%A4%9A%E6%BA%90%E5%AE%9E%E6%97%B6%E4%BF%A1%E6%81%AF%EF%BC%8C%E4%BB%A5%E8%A7%84%E9%81%BF%E7%9B%B4%E6%8E%A5%E7%8E%B0%E5%9C%BA%E6%93%8D%E4%BD%9C%E7%9A%84%E5%8D%B1%E9%99%A9%E4%B8%8E%E5%B1%80%E9%99%90%E3%80%82" target="_blank">
+      <div class="m">基于 VR 的遥操作系统<span>手持控制器调焊枪</span></div></a>
+    <a class="blk" href="https://claude.ai/new?q=%E8%AF%B7%E5%88%86%E4%B8%A4%E9%83%A8%E5%88%86%E5%9B%9E%E7%AD%94%EF%BC%9A%E7%AC%AC%E4%B8%80%E9%83%A8%E5%88%86%EF%BC%8C%E5%85%88%E8%81%94%E7%BD%91%E6%90%9C%E7%B4%A2%EF%BC%8C%E7%BB%99%E5%87%BAHybrid%20Latent%20Variational%20Autoencoder%EF%BC%88HL-VAE%EF%BC%89%E7%9A%84%E9%80%9A%E7%94%A8%E5%AE%9A%E4%B9%89%EF%BC%9B%E7%AC%AC%E4%BA%8C%E9%83%A8%E5%88%86%EF%BC%8C%E7%BB%93%E5%90%88%E8%AE%BA%E6%96%87Human%20Predictive%20Control%20of%20Welding%20Robot%20through%20Generative%20AI%20Enhanced%20Human-Robot%20Collaboration%EF%BC%88arXiv%202611.40107%EF%BC%89%E8%AF%B4%E6%98%8E%E5%AE%83%E5%9C%A8%E6%96%87%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%9A%E8%AE%BA%E6%96%87%E7%94%A8%20HL-VAE%20%E5%9C%A8%E9%9A%90%E7%A9%BA%E9%97%B4%E4%B8%AD%E6%8A%8A%E7%86%94%E6%B1%A0%E5%9B%BE%E5%83%8F%E7%9A%84%E7%BB%93%E6%9E%84%E4%BF%A1%E6%81%AF%E4%B8%8E%E9%9A%8F%E6%9C%BA%E4%BF%A1%E6%81%AF%E8%A7%A3%E8%80%A6%E3%80%82" target="_blank">
+      <div class="m">HL-VAE 生成模型<span>隐空间解耦</span></div></a>
+    <a class="blk" href="https://claude.ai/new?q=%E8%AF%B7%E5%88%86%E4%B8%A4%E9%83%A8%E5%88%86%E5%9B%9E%E7%AD%94%EF%BC%9A%E7%AC%AC%E4%B8%80%E9%83%A8%E5%88%86%EF%BC%8C%E5%85%88%E8%81%94%E7%BD%91%E6%90%9C%E7%B4%A2%EF%BC%8C%E7%BB%99%E5%87%BA%E7%86%94%E6%B1%A0%E5%9B%BE%E5%83%8F%E6%BC%94%E5%8C%96%E7%9A%84%E9%95%BF%E6%97%B6%E9%A2%84%E6%B5%8B%E7%9A%84%E9%80%9A%E7%94%A8%E5%AE%9A%E4%B9%89%EF%BC%9B%E7%AC%AC%E4%BA%8C%E9%83%A8%E5%88%86%EF%BC%8C%E7%BB%93%E5%90%88%E8%AE%BA%E6%96%87Human%20Predictive%20Control%20of%20Welding%20Robot%20through%20Generative%20AI%20Enhanced%20Human-Robot%20Collaboration%EF%BC%88arXiv%202611.40107%EF%BC%89%E8%AF%B4%E6%98%8E%E5%AE%83%E5%9C%A8%E6%96%87%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%9A%E8%A7%A3%E8%80%A6%E5%90%8E%E7%9A%84%E6%A8%A1%E5%9E%8B%E5%AE%9E%E7%8E%B0%E5%AF%B9%E6%9C%AA%E6%9D%A5%E7%86%94%E6%B1%A0%E5%9B%BE%E5%83%8F%E6%BC%94%E5%8C%96%E7%9A%84%E7%B2%BE%E7%A1%AE%E9%95%BF%E6%97%B6%E9%A2%84%E6%B5%8B%EF%BC%8C%E4%BB%8E%E8%80%8C%E5%A4%8D%E7%8E%B0%E7%86%9F%E7%BB%83%E7%84%8A%E5%B7%A5%E9%A2%84%E5%88%A4%E7%86%94%E6%B1%A0%E6%BC%94%E5%8C%96%E7%9A%84%E8%83%BD%E5%8A%9B%EF%BC%8C%E9%99%8D%E4%BD%8E%E8%AE%A4%E7%9F%A5%E8%B4%9F%E6%8B%85%E5%B9%B6%E6%94%AF%E6%8C%81%E5%89%8D%E7%9E%BB%E6%80%A7%E5%86%B3%E7%AD%96%E3%80%82" target="_blank">
+      <div class="m">熔池演化长时预测<span>复现熟练焊工预判</span></div></a>
+  </div>
+  <a class="blk" href="https://claude.ai/new?q=%E8%AF%B7%E5%88%86%E4%B8%A4%E9%83%A8%E5%88%86%E5%9B%9E%E7%AD%94%EF%BC%9A%E7%AC%AC%E4%B8%80%E9%83%A8%E5%88%86%EF%BC%8C%E5%85%88%E8%81%94%E7%BD%91%E6%90%9C%E7%B4%A2%EF%BC%8C%E7%BB%99%E5%87%BA%E9%81%A5%E6%93%8D%E4%BD%9C%E7%84%8A%E6%8E%A5%E7%B3%BB%E7%BB%9F%E7%9A%84%E5%AF%B9%E6%AF%94%E5%AE%9E%E9%AA%8C%E9%AA%8C%E8%AF%81%E7%9A%84%E9%80%9A%E7%94%A8%E5%AE%9A%E4%B9%89%EF%BC%9B%E7%AC%AC%E4%BA%8C%E9%83%A8%E5%88%86%EF%BC%8C%E7%BB%93%E5%90%88%E8%AE%BA%E6%96%87Human%20Predictive%20Control%20of%20Welding%20Robot%20through%20Generative%20AI%20Enhanced%20Human-Robot%20Collaboration%EF%BC%88arXiv%202611.40107%EF%BC%89%E8%AF%B4%E6%98%8E%E5%AE%83%E5%9C%A8%E6%96%87%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%9A%E8%AE%BA%E6%96%87%E6%8A%A5%E5%91%8A%E5%AF%B9%E6%AF%94%E5%AE%9E%E9%AA%8C%E9%AA%8C%E8%AF%81%E4%BA%86%E6%89%80%E5%BC%80%E5%8F%91%E7%9A%84%E7%B3%BB%E7%BB%9F%E8%83%BD%E5%A4%9F%E5%AE%9E%E7%8E%B0%E5%BF%AB%E9%80%9F%E8%80%8C%E7%B2%BE%E7%A1%AE%E7%9A%84%E8%B0%83%E6%95%B4%EF%BC%8C%E6%91%98%E8%A6%81%E6%9C%AA%E7%BB%99%E5%87%BA%E5%85%B7%E4%BD%93%E6%95%B0%E5%80%BC%E6%8C%87%E6%A0%87%E3%80%82" target="_blank">
+    <div class="res good">对比实验<span>验证系统能实现快速而精确的调整（摘要未给数值）</span></div></a>
+  <a class="blk" href="https://claude.ai/new?q=%E8%AF%B7%E5%88%86%E4%B8%A4%E9%83%A8%E5%88%86%E5%9B%9E%E7%AD%94%EF%BC%9A%E7%AC%AC%E4%B8%80%E9%83%A8%E5%88%86%EF%BC%8C%E5%85%88%E8%81%94%E7%BD%91%E6%90%9C%E7%B4%A2%EF%BC%8C%E7%BB%99%E5%87%BA%E4%BB%A5%E4%BA%BA%E4%B8%BA%E4%B8%AD%E5%BF%83%E7%9A%84%E4%BA%BA%E6%9C%BA%E5%8D%8F%E4%BD%9C%EF%BC%88human-centric%20HRC%EF%BC%89%E8%8C%83%E5%BC%8F%E7%9A%84%E9%80%9A%E7%94%A8%E5%AE%9A%E4%B9%89%EF%BC%9B%E7%AC%AC%E4%BA%8C%E9%83%A8%E5%88%86%EF%BC%8C%E7%BB%93%E5%90%88%E8%AE%BA%E6%96%87Human%20Predictive%20Control%20of%20Welding%20Robot%20through%20Generative%20AI%20Enhanced%20Human-Robot%20Collaboration%EF%BC%88arXiv%202611.40107%EF%BC%89%E8%AF%B4%E6%98%8E%E5%AE%83%E5%9C%A8%E6%96%87%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%9A%E8%AE%BA%E6%96%87%E6%8A%8A%E8%AF%A5%E7%B3%BB%E7%BB%9F%E4%BD%9C%E4%B8%BA%E7%BB%9F%E4%B8%80%E4%BA%BA%E7%B1%BB%E4%B8%93%E9%95%BF%E3%80%81%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%89%A7%E8%A1%8C%E4%B8%8E%E8%AE%A1%E7%AE%97%E6%99%BA%E8%83%BD%E7%9A%84%E4%BB%A5%E4%BA%BA%E4%B8%BA%E4%B8%AD%E5%BF%83%20HRC%20%E8%8C%83%E5%BC%8F%E7%9A%84%E8%8C%83%E4%BE%8B%EF%BC%8C%E6%A0%B8%E5%BF%83%E6%98%AF%E7%94%A8%20HL-VAE%20%E9%A2%84%E6%B5%8B%E7%86%94%E6%B1%A0%E6%BC%94%E5%8C%96%E6%9D%A5%E6%94%AF%E6%8C%81%E5%89%8D%E7%9E%BB%E5%86%B3%E7%AD%96%E3%80%82%E5%B9%B6%E8%AE%A8%E8%AE%BA%E5%A6%82%E4%BD%95%E5%BB%B6%E4%BC%B8%E5%88%B0%E6%88%91%E7%9A%84%E7%A0%94%E7%A9%B6%E6%96%B9%E5%90%91%E3%80%82" target="_blank">
+    <div class="conc">结论：用生成模型预测熔池图像演化，可把焊工的预判能力嵌入遥操作系统，形成以人为中心的人机协作范式；与我研究方向的关联在于结构／随机信息的隐空间解耦可迁移到激光增材熔池视觉监测，用于分离稳定几何特征与随机飞溅扰动。</div></a>
+  <details><summary>术语速查（点开）</summary>
+    <div class="term"><b>HL-VAE</b>：混合隐变量自编码器，一类变分自编码器的变体，在隐空间中用不同分量分别承载不同性质的信息。本文中：作为系统核心生成模型，把熔池图像的结构信息与随机信息解耦，支撑未来熔池演化的长时预测。</div>
+    <div class="term"><b>人机协作（HRC）</b>：让人与机器人分工配合完成任务的作业方式，人负责判断与干预，机器人负责执行。本文中：论文的 HRC 焊接系统要同时解决遥操作的物理执行与操作者自适应决策能力两方面问题。</div>
+    <div class="term"><b>熔池（weld pool）</b>：焊接或激光加工中材料被熔化形成的局部液态区域，其形态反映过程状态。本文中：以图像形式被采集，是 HL-VAE 的预测对象，其演化预测用来复现熟练焊工的预判能力。</div>
+  </details>
+</div>
+<div class="card">
+  <div class="meta"><span class="pill">行业动态</span>
+    <a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxNbEd2OURoYUNvXzJxVDh1STVhclFuR3pmTGMxQy1nQVhEejF0WXNhd3ZZNmdlM29lemFaQ2JvXzd5NkFnQUE5enBXQm9XVS02clg0alR0LUlLSFJWNjhySzZzX3R2TW90SGUycGxicXN4VENxWTJtNGJhdS0tendfeWpLSUk3bzJZZkh2dDdSby1QUjhNMFFRVHZRU0RMQTNUSGVQMg?oc=5">原文</a></div>
+  <h2>AMiRIS 助力弥合增材制造的资质认证缺口</h2><div class="en">Machinery Market · 2026-12-02</div>
+  <div class="news">RSS 摘要仅重复标题：报道称 AMiRIS 有助于弥合增材制造的资质认证缺口。摘要片段未披露其具体内容、参与方与适用工艺范围。</div>
+</div>
+<div class="card">
+  <div class="meta"><span class="pill">行业动态</span>
+    <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxQN1lxU2N2WGg3clpNekxidm1YOUxWanVjZ3JGQkluMTYyRFNxbnpEVWxYdjJDWWMxcUN6Q1A0emM0d3hNdXVJTDVoS2lhZ1ZWcmpCeWg2dW1ORl9iMUdlSVhXTnNqMGNVUDIyZzdKQTFzZlhZVTFpd3p5d3VudWJ3dUhUVjRTQVlRSjU5S091Mms2N21KZF82NC1BWVRINjd1TVdLbVlvWm5IdDJWRHhNV2drLTc?oc=5">原文</a></div>
+  <h2>Oqton 发布 MOS 2.0，面向互联化的增材制造生产</h2><div class="en">3D Printing Industry · 2026-12-01</div>
+  <div class="news">RSS 摘要仅重复标题：Oqton 推出 MOS 2.0，用于互联化的增材制造生产。摘要片段未披露新版本的功能变化与支持的设备范围。</div>
+</div>
+</template>
+<div class="foot legend"><span class="st st-good">✓</span>达标或正面　<span class="st st-warn">!</span>背离或意外　<span class="st st-bad">✗</span>失效或未达标<br>↗ 点击可跳转 claude.ai 继续追问（需登录）。评分条为两名评分者均分（0–100）；分项为两人均值（0–10），只高亮最关键的方向贴近度。</div>
+</body>
+</html>
